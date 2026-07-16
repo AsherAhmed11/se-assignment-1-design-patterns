@@ -8,7 +8,7 @@ public class StandardLogIntegration implements PaymentService {
     private LegacyPayService legacyService = new LegacyPayService();
 
     @Override
-    public boolean pay(double amount) 
+    public boolean pay(double amount) {
         java.io.PrintStream original = System.out;
         System.setOut(new java.io.PrintStream(new java.io.OutputStream() {
             public void write(int b) { /* discard */ }
